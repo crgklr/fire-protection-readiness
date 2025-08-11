@@ -1,0 +1,19 @@
+# OS & editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Python http.server artifacts
+*.pyc
+__pycache__/
+
+# Build output (if later added)
+dist/
+build/
+
+# Logs
+*.log
+
+
